@@ -1,0 +1,20 @@
+{
+  "repo": "FacePrintPay/constellation25-adserver",
+  "stack": [
+    ".json(6)",
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)",
+    ".example(1)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 constellation25-adserver | Constellation-25",
+  "file_count": 19,
+  "vercel_url": "https://constellation25-adserver.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/constellation25-adserver/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25-adserver/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/constellation25-adserver/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25-adserver/README.md"
+  ],
+  "synced_at": "2026-12-21T21:05:22.724220"
+}
